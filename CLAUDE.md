@@ -1,9 +1,10 @@
-# 新闻报道收集项目（国际媒体版）
+# 新闻报道收集项目（国际媒体版 · 语言保护主题）
 
 ## 任务说明
 
-收集**国际主流媒体**关于民族、种族、土著、少数群体的新闻报道，
-输出标准化 Excel 表格，供《人权法概论》课程研究使用。
+收集**国际主流媒体**关于**语言保护**（语言权利、濒危语言、母语教育、
+少数民族语言、语言多样性、语言政策）的新闻报道，输出标准化 Excel 表格，
+供《人权法概论》课程研究使用。
 
 不要管国内的媒体。
 
@@ -21,7 +22,7 @@ Excel 文件，列名固定如下：
 | 报道摘要 | 文章摘要，无则留空                    |
 | 原文链接 | 完整 URL                              |
 
-文件命名：`国际媒体_民族种族新闻_YYYYMMDD.xlsx`
+文件命名：`国际媒体_语言保护新闻_YYYYMMDD.xlsx`
 
 ---
 
@@ -30,17 +31,21 @@ Excel 文件，列名固定如下：
 ### 英文关键词（主要）
 
 ```
-ethnicity, ethnic, racial, race, indigenous, minority, minorities,
-indigenous peoples, ethnic minority, racial discrimination
+language protection, language preservation, language rights,
+endangered language, linguistic minority, indigenous language,
+mother tongue, language revitalization, linguistic diversity,
+language policy, minority language, language extinction
 ```
 
 ### 中文关键词（适用于有中文版的媒体）
 
 ```
-民族, 种族, 土著, 少数者, 少数群体
+语言保护, 语言权利, 濒危语言, 母语, 语言多样性,
+语言政策, 少数民族语言, 语言复兴, 方言保护
 ```
 
-规则：标题或摘要中出现任一关键词即纳入收集。
+规则：标题或摘要中出现任一关键词即纳入收集，
+再由 `is_relevant()` 二次过滤剔除编程语言/语言模型/肢体语言等无关命中。
 
 ---
 
@@ -320,3 +325,4 @@ python scraper.py --source bbc --debug        # 调试BBC
 - [X] tier1/cnn.py（Playwright）
 - [X] scraper.py 主程序
 - [X] 测试与输出验证
+- [X] 主题切换为「语言保护」（`language-protection` 分支）
