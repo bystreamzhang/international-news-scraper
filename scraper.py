@@ -22,18 +22,48 @@ import pandas as pd
 # 关键词
 # ---------------------------------------------------------------------------
 EN_KEYWORDS = [
+    # 核心保护/权利
     "language protection",
     "language preservation",
     "language rights",
+    "linguistic rights",
+    "linguistic human rights",
+    # 濒危/消亡
     "endangered language",
-    "linguistic minority",
-    "indigenous language",
-    "mother tongue",
+    "dying language",
+    "language extinction",
+    "language death",
+    "language loss",
+    # 复兴/教育
     "language revitalization",
+    "language revival",
+    "bilingual education",
+    "multilingual education",
+    "mother tongue education",
+    # 少数群体/土著
+    "linguistic minority",
+    "minority language",
+    "indigenous language",
+    "native language",
+    "heritage language",
+    "mother tongue",
+    "native tongue",
+    "linguistic heritage",
     "linguistic diversity",
     "language policy",
-    "minority language",
-    "language extinction",
+    # 具体濒危/少数语言（覆盖高信噪比长尾）
+    "Welsh language",
+    "Irish language",
+    "Gaelic language",
+    "Cornish language",
+    "Māori language",
+    "Maori language",
+    "Sami language",
+    "Basque language",
+    "Catalan language",
+    "Occitan language",
+    "Aboriginal language",
+    "First Nations language",
 ]
 
 ZH_KEYWORDS = [
@@ -41,11 +71,19 @@ ZH_KEYWORDS = [
     "语言权利",
     "濒危语言",
     "母语",
+    "母语教育",
     "语言多样性",
     "语言政策",
     "少数民族语言",
+    "少数语言",
     "语言复兴",
+    "语言消亡",
+    "语言灭绝",
     "方言保护",
+    "土著语言",
+    "原住民语言",
+    "双语教育",
+    "语言权",
 ]
 
 # ---------------------------------------------------------------------------
